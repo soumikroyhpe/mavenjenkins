@@ -44,12 +44,13 @@
             <artifactId>maven-compiler-plugin</artifactId>
             <version>3.14.0</version>
             <configuration>
+            	 <release>21</release>
+            	 <systemPropertyVariables>
+           			 <Browser>${Browser}</Browser>
+        		</systemPropertyVariables>
                   <suiteXmlFiles>
                     	<suiteXmlFile>testng.xml</suiteXmlFile>
                 	</suiteXmlFiles>
-                	<systemPropertyVariables>
-                		<browser>${Browser}</browser>
-                	</systemPropertyVariables>
             </configuration>
         </plugin>
     </plugins>
