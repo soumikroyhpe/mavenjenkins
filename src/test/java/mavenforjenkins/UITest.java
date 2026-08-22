@@ -21,11 +21,11 @@ public class UITest {
 		
 		WebDriver driver = null;
 		
-		if(browserName.contains("Chrome")) {
+		if(browserName.equalsIgnoreCase("Chrome")) {
 			WebDriverManager.chromedriver().setup();
 			driver = new ChromeDriver();
 			
-		} else if(browserName.contains("Edge")) {
+		} else if(browserName.equalsIgnoreCase("Edge")) {
 			EdgeOptions options = new EdgeOptions();	
 			options.addArguments("--no-sandbox");
 			options.addArguments("--disable-dev-shm-usage");
