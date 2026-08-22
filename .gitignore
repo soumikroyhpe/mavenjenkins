@@ -1,0 +1,98 @@
+# ==============================
+# Maven
+# ==============================
+target/
+*.class
+
+# ==============================
+# IntelliJ IDEA
+# ==============================
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# ==============================
+# Eclipse
+# ==============================
+.classpath
+.project
+.settings/
+
+# ==============================
+# VS Code
+# ==============================
+.vscode/
+
+# ==============================
+# Java
+# ==============================
+*.log
+hs_err_pid*
+replay_pid*
+
+# ==============================
+# TestNG / Test Reports
+# ==============================
+test-output/
+surefire-reports/
+failsafe-reports/
+
+# ==============================
+# Allure Reports
+# ==============================
+allure-results/
+allure-report/
+
+# ==============================
+# Extent Reports
+# ==============================
+extent-reports/
+test-output/
+
+# ==============================
+# Selenium
+# ==============================
+screenshots/
+*.png
+*.jpg
+*.jpeg
+
+# ==============================
+# WebDriver binaries
+# ==============================
+chromedriver
+chromedriver.exe
+geckodriver
+geckodriver.exe
+msedgedriver
+msedgedriver.exe
+
+# ==============================
+# OS files
+# ==============================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==============================
+# Temporary files
+# ==============================
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# ==============================
+# Environment / secrets
+# ==============================
+.env
+.env.*
+*.key
+*.pem
+
+# ==============================
+# Jenkins
+# ==============================
+jenkins-home/

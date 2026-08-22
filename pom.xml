@@ -26,7 +26,7 @@
 	<dependency>
     	<groupId>org.seleniumhq.selenium</groupId>
     	<artifactId>selenium-java</artifactId>
-    	<version>4.23.0</version>
+    	<version>4.47.0</version>
 	</dependency>
 	
 	<dependency>
@@ -47,6 +47,9 @@
                   <suiteXmlFiles>
                     	<suiteXmlFile>testng.xml</suiteXmlFile>
                 	</suiteXmlFiles>
+                	<systemPropertyVariables>
+                		<browser>${Browser}</browser>
+                	</systemPropertyVariables>
             </configuration>
         </plugin>
     </plugins>
