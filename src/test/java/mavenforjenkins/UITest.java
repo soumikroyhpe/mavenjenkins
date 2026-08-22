@@ -25,7 +25,7 @@ public class UITest {
 			driver = new ChromeDriver();
 			
 		} else if(browserName.contains("Edge")) {
-			//WebDriverManager.edgedriver().setup();
+			WebDriverManager.edgedriver().setup();
 			driver = new EdgeDriver();
 		}
 			
